@@ -1,0 +1,151 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-cpanel-json-xs:perl-cpanel-json-xs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "gcc",
+      "make",
+      "perl",
+      "perl(B)",
+      "perl(CBOR::XS)",
+      "perl(CPAN::Meta::YAML)",
+      "perl(Carp)",
+      "perl(Compress::LZF)",
+      "perl(Config)",
+      "perl(Convert::Bencode)",
+      "perl(Data::Dump)",
+      "perl(Data::Dumper)",
+      "perl(Devel::Peek)",
+      "perl(Encode) >= 1.9081",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(POSIX)",
+      "perl(Scalar::Util)",
+      "perl(Test)",
+      "perl(Test::More) >= 0.88",
+      "perl(Test::Simple)",
+      "perl(Tie::Array)",
+      "perl(Tie::Hash)",
+      "perl(XSLoader)",
+      "perl(YAML)",
+      "perl(YAML::Syck)",
+      "perl(YAML::XS)",
+      "perl(charnames)",
+      "perl(constant)",
+      "perl(lib)",
+      "perl(overload)",
+      "perl(strict)",
+      "perl(threads)",
+      "perl(threads::shared) >= 1.21",
+      "perl(utf8)",
+      "perl(warnings)",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Scalar::Util)",
+      "perl(overload)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Cpanel-JSON-XS@4.40-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8e8193b94cabe1eac38cc9884e621452fe7fd4785c629db13eaa3da8e1e3d0ae",
+  "metadata_format": 2,
+  "package_dir": "perl-Cpanel-JSON-XS",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Cpanel-JSON-XS.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Cpanel-JSON-XS-4.40.tar.gz",
+        "gost12": "bda4cfbbc6b479dace5c85bc49968fd1cce8632d5970eca43e096c7fe87bed27",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Cpanel-JSON-XS-4.40.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RU/RURBAN/Cpanel-JSON-XS-4.40.tar.gz",
+        "sha256": "785473f07673b197e1c29964e9445ed969ee0b4b2adf51d7bebec6887cd3514c",
+        "size": 261420,
+        "token": "https://cpan.metacpan.org/authors/id/R/RU/RURBAN/Cpanel-JSON-XS-4.40.tar.gz",
+        "wanted": "Cpanel-JSON-XS-4.40.tar.gz"
+      },
+      {
+        "dst_name": "Cpanel-JSON-XS-4.20-signature.patch",
+        "gost12": "a87d9be0f059298c690638aeeb620eec57abcc74126ed02922c239f3b23c814c",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Cpanel-JSON-XS-4.20-signature.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Cpanel-JSON-XS/raw/rawhide/f/Cpanel-JSON-XS-4.20-signature.patch",
+        "sha256": "c837a9cb340507cd783c73aa5a23843f2eb8bf10350db60b0c1a0e307156e775",
+        "size": 273,
+        "token": "https://src.fedoraproject.org/rpms/perl-Cpanel-JSON-XS/raw/rawhide/f/Cpanel-JSON-XS-4.20-signature.patch",
+        "wanted": "Cpanel-JSON-XS-4.20-signature.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.40-1",
+    "gost12": "85294b6df9d93d8a95967257a2a279db753625b4a32841cadf31917156d92a08",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Cpanel-JSON-XS",
+    "preprocessed_sha256": "18b1b0b0c8425b7155e8cf6e27e0afe071be33e5b4527de10effc57e5a6e5350",
+    "release": "1",
+    "sha256": "a82235a6ff3741db2acff0e3aaf10acfa99490089d3db4aa0b0b734d94affdb3",
+    "summary": "Fast and correct JSON serializer (Cpanel JSON::XS)",
+    "url": "https://metacpan.org/release/Cpanel-JSON-XS",
+    "version": "4.40"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

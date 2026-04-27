@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Cpanel-JSON-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Cpanel-JSON-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Cpanel-JSON-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.40-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a82235a6ff3741db2acff0e3aaf10acfa99490089d3db4aa0b0b734d94affdb3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8e8193b94cabe1eac38cc9884e621452fe7fd4785c629db13eaa3da8e1e3d0ae"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Cpanel-JSON-XS@4.40-1",
+      "type": "library",
+      "version": "4.40-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "785473f07673b197e1c29964e9445ed969ee0b4b2adf51d7bebec6887cd3514c"
+        }
+      ],
+      "name": "Cpanel-JSON-XS-4.40.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RU/RURBAN/Cpanel-JSON-XS-4.40.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Cpanel-JSON-XS-4.40.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c837a9cb340507cd783c73aa5a23843f2eb8bf10350db60b0c1a0e307156e775"
+        }
+      ],
+      "name": "Cpanel-JSON-XS-4.20-signature.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Cpanel-JSON-XS/raw/rawhide/f/Cpanel-JSON-XS-4.20-signature.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Cpanel-JSON-XS-4.20-signature.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Cpanel-JSON-XS"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Cpanel-JSON-XS",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Cpanel-JSON-XS"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.40-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "a82235a6ff3741db2acff0e3aaf10acfa99490089d3db4aa0b0b734d94affdb3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8e8193b94cabe1eac38cc9884e621452fe7fd4785c629db13eaa3da8e1e3d0ae"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Cpanel-JSON-XS@4.40-1",
+      "type": "library",
+      "version": "4.40-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
